@@ -1,6 +1,6 @@
 import OpenAI from 'openai';
 const openai = new OpenAI({
-  apiKey: process.env.OPENAI_API_KEY ||'sf-proj-nklnlhnlnklnklRkmkm_CWSzQpQfDcci_vjMG_9ohqL-R0klGrUgE-HAo1KlgYhKxCc8N0rgoA_jkgfd'
+  apiKey: process.env.OPENAI_API_KEY
   });
 
 // Call OpenAI API for dream interpretation
